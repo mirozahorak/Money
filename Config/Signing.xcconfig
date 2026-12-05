@@ -1,0 +1,22 @@
+// Code signing for Money and its widget.
+//
+// This file is committed. It lets a clean clone build and run without an Apple
+// Developer account: both targets are signed ad hoc ("Sign to Run Locally").
+// Ad hoc builds run, but two things need a real team signature:
+//   - API keys: the data-protection Keychain refuses ad hoc apps (error -34018),
+//     so Settings shows that keys could not be saved. Keyless sources still work.
+//   - The widget: it reads the app's saved rates through an App Group. An App Group
+//     entitlement needs a provisioning profile, so ad hoc builds use the entitlements in
+//     Config/AdHoc/, which leave it out. The ad hoc widget then shows
+//     "Open Money to load this pair".
+//
+// To sign with your own team, copy Signing.local.xcconfig.example to
+// Signing.local.xcconfig and fill it in. Signing.local.xcconfig is in .gitignore.
+
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+MONEY_APP_ENTITLEMENTS = Config/AdHoc/money.entitlements
+MONEY_WIDGET_ENTITLEMENTS = Config/AdHoc/MoneyWidgetExtension.entitlements
+
+#include? "Signing.local.xcconfig"

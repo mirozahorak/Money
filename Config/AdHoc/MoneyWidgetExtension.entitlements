@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Ad hoc builds only (Config/Signing.xcconfig): MoneyWidgetExtension.entitlements without
+	     the App Group, which needs a provisioning profile. The sandbox comes from the
+	     ENABLE_APP_SANDBOX build setting. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+</dict>
+</plist>

@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Xcode — user-specific state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Build products
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.app.dSYM.zip
+*.dSYM
+*.dSYM.zip
+*.moved-aside
+*.hmap
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# CocoaPods / Carthage (unused today, harmless to keep)
+Pods/
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/screenshots/**/*.png
+
+# Misc archives
+*.zip
+
+# Swift package build output
+MoneyKit/.build/
+
+# Private signing config (see Config/Signing.local.xcconfig.example and README.md)
+Config/Signing.local.xcconfig
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+
+# Local App Store Connect tooling state (contains review contact details)
+.asc/

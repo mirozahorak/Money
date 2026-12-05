@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Widget links: sk-misia-money://pair/USD-UGX. Keep in step with MoneyKit's MoneyDeepLink.scheme. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>sk.misia.money.widget-link</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>sk-misia-money</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

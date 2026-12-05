@@ -1,0 +1,13 @@
+// Copy to Config/Signing.local.xcconfig (ignored by git) and fill in your team.
+// Find your Team ID at https://developer.apple.com/account under Membership details.
+// With your own team you will probably also want your own bundle IDs and App Group:
+// change PRODUCT_BUNDLE_IDENTIFIER in the project and the group in both .entitlements
+// files and in MoneyKit's WidgetSnapshotStore.
+
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+
+// Full entitlements, including the App Group the widget needs.
+MONEY_APP_ENTITLEMENTS = money/money.entitlements
+MONEY_WIDGET_ENTITLEMENTS = MoneyWidgetExtension.entitlements
