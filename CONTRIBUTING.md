@@ -53,6 +53,11 @@ widget, and describe the source in the README.
 User-facing text is plain SwiftUI string literals, ready for a String Catalog. If you would
 like to translate Money, open an issue first so the catalogue can be set up once.
 
+## Releases
+
+Maintainers build signed, notarized releases as described in
+[HOW_TO_RELEASE.md](HOW_TO_RELEASE.md).
+
 ## Licence
 
 By contributing, you agree that your contribution is licensed under the

@@ -37,6 +37,12 @@ Money shows **reference rates, not quotes**. Banks and exchange offices use thei
 and the sources publish once a day, so a rate can be a day or more old. Money shows the
 observation date next to every rate.
 
+## Download
+
+Get the signed and notarized **Money-1.0.dmg** from
+[Releases](https://github.com/mirozahorak/Money/releases/latest), open it and drag Money to
+Applications. See [CHANGELOG.md](CHANGELOG.md) for what's new.
+
 ## Requirements
 
 - macOS 15.7 or later (Apple silicon or Intel)

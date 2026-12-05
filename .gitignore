@@ -48,3 +48,6 @@ Config/Signing.local.xcconfig
 
 # Local App Store Connect tooling state (contains review contact details)
 .asc/
+
+# Release signing (see HOW_TO_RELEASE.md)
+exportOptions.local.plist

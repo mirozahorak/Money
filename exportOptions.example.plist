@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Copy to exportOptions.local.plist (ignored by git) and fill in your team.
+         Automatic signing lets Xcode create the Developer ID provisioning profiles that the
+         widget's App Group and the API-key Keychain need. -->
+    <key>method</key>
+    <string>developer-id</string>
+    <key>teamID</key>
+    <string>YOUR_TEAM_ID</string>
+    <key>signingStyle</key>
+    <string>automatic</string>
+</dict>
+</plist>
